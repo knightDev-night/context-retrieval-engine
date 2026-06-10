@@ -1,5 +1,9 @@
 # PDF RAG Assistant
 
+## 🚀 Live Demo
+
+🔗 **[Launch PDF RAG Assistant](https://rag-application-5fervkppxrmuxgjjbnhddb.streamlit.app/)**
+
 ## Overview
 
 PDF RAG Assistant is a Retrieval-Augmented Generation (RAG) application built using LangChain, ChromaDB, OpenAI Embeddings, Mistral AI, and Streamlit.
